@@ -1,0 +1,160 @@
+/* Import Font dari Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap");
+
+/* Reset dasar dan styling utama */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(120deg, #f6d365, #fda085);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 50px;
+}
+
+/* Kontainer utama */
+.container {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 650px;
+  padding: 30px;
+}
+
+header h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #555;
+  font-weight: 600;
+}
+
+/* Styling Form */
+#todo-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#todo-input,
+#date-input {
+  font-family: "Poppins", sans-serif;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+#todo-input {
+  flex-grow: 1; /* Input teks mengambil ruang lebih banyak */
+}
+
+#todo-input:focus,
+#date-input:focus {
+  border-color: #fda085;
+}
+
+.add-btn {
+  padding: 12px 20px;
+  background: #fda085;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.add-btn:hover {
+  background: #f6d365;
+}
+
+/* Kontainer To-Do dan Filter */
+.filter-container {
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#filter-todos {
+  padding: 8px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+}
+
+/* Styling daftar To-Do */
+.todo-list {
+  list-style: none;
+}
+
+.todo-item {
+  background: #f9f9f9;
+  margin-bottom: 10px;
+  padding: 15px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.5s ease;
+}
+
+.todo-item.completed {
+  text-decoration: line-through;
+  opacity: 0.5;
+  background: #e0e0e0;
+}
+
+.todo-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.todo-text {
+  font-weight: 400;
+}
+
+.todo-date {
+  font-size: 0.8rem;
+  color: #777;
+  margin-top: 4px;
+}
+
+.todo-actions button {
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 5px;
+  color: white;
+  font-size: 0.9rem;
+  margin-left: 5px;
+  transition: opacity 0.3s ease;
+}
+
+.todo-actions button:hover {
+  opacity: 0.8;
+}
+
+.complete-btn {
+  background: #28a745;
+}
+
+.delete-btn {
+  background: #dc3545;
+}
+
+/* Efek saat item dihapus */
+.fall {
+  transform: translateY(8rem) rotateZ(20deg);
+  opacity: 0;
+}
